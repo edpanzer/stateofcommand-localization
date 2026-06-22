@@ -39,9 +39,10 @@ ui.button.play_as=Jouer avec
 ui.window.settings=Paramétres
 ui.settings.secondary_icons=Utiliser les icônes des unités secondaires
 ui.settings.flag_zoom_out=Afficher le drapeau lors du dézoom (Unités)
-ui.settings.nation_overlay=Nation Overlay (N)
-ui.settings.always_flag=Always Show Flag on Units (F)
-ui.settings.unit_size=Unit Size
+ui.settings.nation_overlay=Superposition de la nation (N)
+
+ui.settings.always_flag=Toujours afficher le drapeau sur les unités (F)
+ui.settings.unit_size=Taille de l'unité
 
 # UI Manager| City tab (single city)
 ui.label.pop=Pop: %d
