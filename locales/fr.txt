@@ -1,0 +1,371 @@
+# -------------------------------------
+# State of Command: French locale
+# Format: key=value
+# Lines starting with # are comments
+# -------------------------------------
+
+# Main Menu
+menu.button.start_game= Commencer le jeu
+menu.button.profile=Profil
+menu.button.settings=Paramétres
+menu.button.quit=Quitter
+menu.intro.presented_by=Présenté par
+menu.intro.layth_issam_elzaim= L a y t h  I s s a m  E l  Z a i m
+# You can transliterate or get the equivalent of my name in your language, 
+#make sure to do a space between each character that is next to each other, 
+#and double space where there would normally be 1 space.
+
+# Settings| NEW STUFF AND THAT'S IT [No other updates past my name and the settings for now]
+ui.settings.title=Paramétres
+ui.settings.tab.graphics=Graphiques
+ui.settings.tab.language=Langue
+ui.settings.tab.game_visuals=Visuels du jeu
+
+ui.settings.resolution=Résolution
+ui.settings.window_mode=Mode fenétre
+
+ui.settings.language=Langue
+
+# UI Manager| Flag Bar
+ui.button.diplomacy=Diplomacie
+ui.button.economy=Economie
+ui.button.unset=Désarmé
+ui.button.military=Militaire
+
+# UI Manager| Country Select
+ui.button.play_as=Jouer avec
+
+# UI Manager| Settings
+ui.window.settings=Paramétres
+ui.settings.secondary_icons=Utiliser les icônes des unités secondaires
+ui.settings.flag_zoom_out=Afficher le drapeau lors du dézoom (Unités)
+ui.settings.nation_overlay=Nation Overlay (N)
+ui.settings.always_flag=Always Show Flag on Units (F)
+ui.settings.unit_size=Unit Size
+
+# UI Manager| City tab (single city)
+ui.label.pop=Pop: %d
+ui.label.buildings=Bâtiments:
+ui.label.no_buildings=Pas de Bâtiments 
+ui.label.construct=Construire:
+ui.button.factory=Usine
+ui.button.military_hq=QG militaire
+ui.button.depot=Dépôt
+
+# UI Manager| City Tab (multiple cities)
+ui.label.cities_selected=%zu villes sélectionnées
+ui.label.total_buildings=Total des bâtiments:
+ui.label.no_buildings_selected=Aucun bâtiment dans les villes sélectionnées
+ui.button.create_units=Créer des unités
+ui.button.construct_buildings=Construire Bâtiments
+
+# UI Manager| Building Tab
+ui.building.industrial_factory=Usine industrielle
+ui.building.production_lines=Lignes de production:
+ui.building.inventory=Inventaire:
+ui.building.no_items=Aucun article
+ui.button.add_production_line=Ajouter ligne de production
+ui.building.military_hq_title=QG Militaire
+ui.button.spawn_unit=Déployer l'unité
+ui.building.supply_depot=Dépôt d'approvisionnement
+ui.building.stored_equipment=Équipement stocké:
+ui.label.empty=Vide
+
+# UI Manager| Unit Creation Tab
+ui.label.select_unit_type=Selectionner le type d'unité:
+ui.button.cancel=Annuler
+
+# UI Manager| Unit Tooltip
+ui.tooltip.no_equipment=Pas d'equipment
+ui.tooltip.morale=Moral: %.1f
+ui.tooltip.retreat_behavior=Retraiter le comportement: %s
+ui.retreat.normal=Normale
+ui.retreat.hold_position=Maintenir la position
+ui.retreat.fallback=Retomber
+ui.tooltip.forming=FORMATION: %.0f%%
+
+# UI Manager| Invasion Mode
+ui.invasion.mode_active=MODE D'INVASION ACTIF
+ui.invasion.draw_line=Tracer la ligne offensive pour planner
+ui.invasion.toggle_off=Appuyez sur 'I' pour désactiver
+ui.button.execute=EXECUTER
+
+# UI Manager| Building Creation Tab
+ui.window.construct_building=Construire un bâtiment
+ui.label.construct_building=Construire un bâtiment :
+
+# UI Manager| Diplomacy tab
+ui.diplomacy.your_nation=Ton Pays:
+ui.diplomacy.status_ally=ALLIÉE
+ui.diplomacy.status_war=EN GUERRE
+ui.diplomacy.status_neutral=Neutre
+ui.diplomacy.button_ally=Déclarer Alliance
+ui.diplomacy.button_war=Declare Guérre
+ui.diplomacy.button_break_alliance=Briser Alliance
+ui.diplomacy.button_peace=Declarer Paix
+ui.diplomacy.info_tooltip=Cliquez avec le bouton droit sur la carte pour  fermer
+
+# Editor| Top Bar
+editor.btn.provinces=Provinces
+editor.btn.cities=Villes
+editor.btn.urban=Urbain
+editor.btn.roads=Rues
+editor.btn.buildings=Bàtiments
+editor.btn.units=Unités
+editor.btn.nations=Pays
+editor.btn.draw_province=Drasser Province
+editor.btn.definitions=Définitions
+editor.btn.ref=+ Ref
+editor.tooltip.render_settings=Paramètres de rendu
+editor.label.modified=[MODIFIÉ]
+editor.label.no_map=Aucune carte chargée — ouvrez le navigateur de ressources pour charger un ensemble de cartes
+
+# Editor| Resource Browser
+editor.window.resource_browser=Navigateur de ressources
+editor.tab.maps=Cartes
+editor.tab.units=Unités
+editor.tab.flags=Drapeaux
+editor.btn.refresh=Actualiser
+editor.btn.load_map=Charger carte
+editor.btn.save_map=Sauvegarder carte
+editor.btn.load_unit_set=Charger ensemble d'unités
+editor.btn.save_flags=Sauvegarder drapeaux
+editor.btn.load_flag_set=Charger ensemble de drapeaux
+editor.btn.duplicate=Dupliquer
+editor.btn.save_to=Enregistrer dans...
+editor.hint.new_set_name=Nouvelle ensemble de noms...
+editor.btn.create=Créer
+editor.btn.save_all=Enregistrér tout (Ctrl+S)
+editor.label.unsaved=Changements pas enregistré!
+editor.hint.or_new_name=Ou tapez un nouveau nom...
+editor.btn.save=Sauvegarder
+
+# Editor| Duplicate / Save To Popups
+editor.popup.duplicate_title=Dupliquer l'esnemble
+editor.popup.duplicate_format=Dupliquer %s ensemble
+editor.popup.new_name_label=Nouveau nom
+editor.btn.duplicate_confirm=Dupliquer
+editor.btn.cancel=Annuler
+editor.popup.save_to_title=Enregistrer dans l'ensmeble
+editor.popup.save_to_format=Enregistrer données actuelles dans %s ensemble:
+editor.set_type.map=Carte
+editor.set_type.unit=Unité
+editor.set_type.flag=Drapeau
+
+# Editor| Province Panel
+editor.window.province=Propriétés provinciales
+editor.label.province_id=Numéro de province: %d
+editor.input.province_name=Nom de la province
+editor.input.owning_nation=Nation propriétaire
+editor.input.assign_nation=Assigner dans la nation
+editor.label.vertices=Sommets: %d  (limite : %d)
+editor.label.vertex_info=Sommets #%d  (%.6f, %.6f)
+editor.input.vertex_pos=Position
+editor.label.belongs_to=Appartient à la province: %d (%s)
+editor.input.reassign_id=Réassigner à le numéro de province
+editor.btn.reassign=Réassigner le sommet
+editor.btn.remove_vertex=Supprimer sommets
+editor.label.interior_vertex=(sommet intérieur)
+editor.label.min_verts=(min 3 verts)
+editor.label.province_management=Gestion provinciale
+editor.btn.stop_adding=Arrêter d'ajouter
+editor.btn.add_vertex=Ajouter Sommet
+editor.label.click_boundary=Cliquez sur la limite pour insérer
+editor.btn.draw_new_province=Dessiner une nouvelle province
+editor.label.drawing_verts=Entrain de dessiner... (%d verts)
+editor.btn.delete_province=Supprimer cette province
+
+# Editor| Nation Panel
+editor.window.nation=Propriétés de pays
+editor.label.nation_hash=Hash: %u  Provinces: %d
+editor.input.nation_name=Nom de  nation
+editor.label.no_flag=(pas de drapeau)
+editor.label.flag_set=Ensemble de drapeaux: %s
+editor.btn.change_flag=Changer drapeau...
+editor.label.allies=Alliées
+editor.btn.add_ally=Ajouter Alliée
+editor.label.enemies=Enemies
+editor.btn.add_enemy=Ajouter Enemie
+editor.label.province_list_header=Liste de provinces
+editor.label.state_management=Gestion de l'état
+editor.input.new_state_name=Nom du nouvel État##nouvelleétat
+editor.btn.create_state=Créer un état
+editor.btn.delete_state=Supprimer cet état
+
+# Editor| City Panel
+editor.window.city=Éditeur de ville
+editor.label.cities_count=Villes: %d
+editor.btn.placing_cities=Entrain de places des villes...
+editor.btn.place_city=Placer des villes
+editor.label.click_map_place=Cliquez sur la carte pour placer
+editor.label.city_id=Ville #%d
+editor.input.city_name=Nom
+editor.input.city_state=État
+editor.input.city_province=Province
+editor.input.population=Population
+editor.input.lon_lat=Lon / Lat
+editor.checkbox.urban_area=Zone urbaine
+editor.label.world_coords=Monde: (%.4f, %.4f)
+editor.btn.delete_city=Supprimer la ville
+editor.input.filter=Filtrér
+
+# Editor| Road Panel
+editor.window.road=Éditeur de routes
+editor.label.segments=Segments: %d
+editor.btn.new_segment=Nouvelle Segment
+editor.label.add_mode=AJOUTER UN MODE
+editor.btn.stop=Arrêt
+editor.btn.add_points=Ajouter des points
+editor.label.segment_info=Segment #%d (%d pts)
+editor.input.point_pos=Position du point
+editor.btn.delete_point=Supprimer le point
+editor.btn.delete_segment=Supprimer le Segment
+
+# Editor| Building Panel
+editor.window.building=Editeur de bâtiments
+editor.label.buildings_click=Bâtiments : %d — cliquez sur la carte pour placer
+editor.label.building_id=Bàtiment #%d
+editor.input.building_type=Type
+editor.input.owner_state=État du propriétaire
+editor.input.city_assign=Ville
+editor.input.building_pos=Position
+editor.label.drag_map=Faites glisser la carte pour la déplacer
+editor.label.factory_props=Propriétés d'usine
+editor.input.throughput=Capacité de débit
+editor.input.shipping_threshold=Seuil d'expédition
+editor.label.production_lines_count=Lignes de production: %d
+editor.input.equipment=Équipement
+editor.input.capacity=Capacité
+editor.btn.remove=Supprimér
+editor.btn.add_production_line=Ajouter une ligne de production
+editor.label.depot_props=Propriétés du dépôt
+editor.input.max_equipment=Capacité maximale de l'équipement
+editor.input.max_manpower=Max Manpower Capacity
+editor.label.military_hq=QG Militaire
+editor.label.no_additional_props=Aucune propriété supplémentaire
+editor.btn.delete_building=Supprimer le bâtiment
+
+# Editor| Unit Panel
+editor.window.unit=Editeur d'unités
+editor.label.units_click=Unités: %d  — cliquez sur la carte pour placer
+editor.label.unit_id=Unité #%d
+editor.input.given_name=Nom
+editor.label.given_name_hint=Nom de l'unité (négligable, généré automatiquement)
+editor.input.definition=Définition
+editor.checkbox.fully_formed=Forme complète (apparition à pleine puissance)
+editor.btn.generate_name=Nom automatique
+editor.btn.delete_unit=Supprimer l'unité
+
+# Editor| Status Bar
+editor.mode.provinces=Provinces
+editor.mode.cities=Villes
+editor.mode.urban_areas=Zones urbaines
+editor.mode.roads=Rues
+editor.mode.buildings=Bàtiments
+editor.mode.units=Unités
+editor.mode.nations=Pays
+editor.status.modified=[MODIFIÉ]
+editor.status.dropper_active=| GOUTTE-POTTES ACTIVE
+editor.status.add_vertex=| AJOUTER UN SOMMET
+editor.status.no_map=Aucune carte chargée
+
+# Editor| Help Overlay
+editor.window.controls=Contrôles
+editor.help.navigation=Navigation
+editor.help.wasd=WASD / Glisser à droite : Panoramique
+editor.help.scroll=Scroll: Zoom
+editor.help.selection=Sélection
+editor.help.click=Click: Sélectionner/Placer
+editor.help.shift_click=Maj+Clic : Nation (mode provincial)
+editor.help.drag=Drag: Mouvement selectionée
+editor.help.escape=Escape: Désélectionner
+editor.help.ctrl_s=Ctrl+S: Enregistrer tout
+editor.help.pick=Pick button: Outil compte-gouttes
+
+# Editor| Dropper Overlay
+editor.dropper.click_province=Cliquez sur la province pour sélectionner l'état.
+
+# Editor| Dropper Button
+editor.btn.picking=Entrain de Sélectionner...
+editor.btn.pick=Sélectionner
+editor.tooltip.dropper=Cliquez sur une province sur la carte pour sélectionner son État propriétaire.
+
+# Editor| Nation/Province Combo Filters
+editor.hint.search_nations=Rechercher des pays...
+editor.hint.search_provinces=Search des provinces...
+
+# ---- Editor — Province Creation Panel ----
+editor.window.draw_province=Dessiner Province
+editor.label.click_map_vertices=Cliquez sur la carte pour placer les sommets.
+editor.label.vertices_placed=Sommets placés: %d
+editor.input.create_prov_name=Nom##crprov
+editor.input.create_prov_state=État##crprov
+editor.btn.undo_last=Annuler le dernier sommet
+editor.btn.finish_province=Finir Province
+editor.label.or_click_firstOu cliquez près du premier sommet (point vert) pour fermer la forme.
+editor.label.min_3_verts=Placez au moins 3 sommets pour terminer.
+
+# Editor| Reference Overlay Panel
+editor.window.ref_image=Propriétés de l'image de référence
+editor.btn.delete=Supprimer
+editor.btn.unlock=Ouvrir
+editor.btn.lock=Verrouillér
+editor.btn.hide=Cacher
+editor.btn.show=Montrer
+editor.input.opacity=Opacité
+editor.input.position=Position
+editor.input.size=Taille (W/H)
+editor.input.scale=Échelle
+editor.btn.fit_to_map=Ajuster à la carte
+
+# Editor| Render Settings 
+editor.window.render_settings=Paramètres de rendu
+editor.label.tile_textures=Textures de carreaux
+editor.checkbox.show_tile_textures=Afficher les textures des carreaux
+editor.input.tint_strength=Force de la teinte
+editor.label.nation_rendering=Rendu des nations
+editor.checkbox.render_by_nation=Rendu par couleur de nation
+editor.checkbox.show_nation_flags=Afficher les drapeaux des nations
+editor.tooltip.nation_flags=Afficher les drapeaux nationaux au-dessus du centre de leur territoire.
+editor.label.layer_opacities=Opacités des calques
+editor.input.provinces_opacity=Opacités du Provinces
+editor.input.roads_opacity=Opacité de Rues
+editor.input.city_dots_opacity=City Dots
+editor.input.urban_areas_opacity=Urban Areas
+editor.input.buildings_opacity=Opacités de bàtiments
+editor.input.units_opacity=Unités
+editor.btn.reset_all=Tout réinitialiser
+
+# Editor| Urban Area Panel
+editor.window.urban=Éditeur de zones urbaines
+editor.label.urban_count=Zones urbaines: %d
+editor.btn.draw_urban=Dessiner une zone urbaine
+editor.label.drawing_urban=Entrain de dessiner... (%d verts)
+editor.label.urban_id=Zone urbaine %d (%d sommets de la limite)
+editor.input.urban_name=Nom
+editor.input.urban_state=État du propriétaire
+editor.input.urban_province=Province
+editor.input.urban_pop=Population
+editor.input.filter_urban=Filtre##urbain
+
+# Editor| Urban Area Creation Panel
+editor.window.draw_urban=Dessiner une zone urbaine
+editor.input.create_urban_name=Nom##crurbain
+editor.input.create_urban_state=State##crurbain
+editor.btn.finish_urban=Terminer de dessiner la zone urbaine
+
+# Editor| Nation Editor Tab
+editor.window.nation_editor=Éditeur de pays
+editor.label.nations_count=Pays: %d
+editor.input.filter_nations=Filtrer##nations
+editor.label.selected_nation=Sélectionné : %s
+editor.input.nation_name_ne=Nom de la nation##non
+editor.label.provinces_ne=Provinces##non
+
+# Editor| Definition Editor 
+editor.window.definition_editor=Éditeur de définition
+editor.btn.equipment_tab=Équipement
+editor.btn.units_tab=Unités
+editor.btn.save_all_def=Enregistrer tout
+editor.btn.close=Fermer
+editor.label.background_icons=Icônes d'arrière-plan
